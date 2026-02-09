@@ -6,23 +6,53 @@ Este repositorio contiene una colección de logos de las diferentes unidades aca
 
 El repositorio está organizado en dos categorías principales:
 
-### Media Superior
-Logos de los Centros de Estudios Científicos y Tecnológicos (CECyT):
-- CECyT 1
+### Media Superior (20 logos)
 
-### Superior
+Logos de los Centros de Estudios Científicos y Tecnológicos (CECyT) y Centros de Estudios Tecnológicos (CET):
+
+#### CECyTs - Centros de Estudios Científicos y Tecnológicos
+
+- **CECyT 1** "Gonzalo Vázquez Vela"
+- **CECyT 2** "Miguel Bernard"
+- **CECyT 3** "Estanislao Ramírez Ruiz"
+- **CECyT 4** "Lázaro Cárdenas"
+- **CECyT 5** "Benito Juárez"
+- **CECyT 6** "Miguel Othón de Mendizábal"
+- **CECyT 7** "Cuauhtémoc"
+- **CECyT 8** "Narciso Bassols"
+- **CECyT 9** "Juan de Dios Bátiz"
+- **CECyT 10** "Carlos Vallejo Márquez"
+- **CECyT 11** "Wilfrido Massieu"
+- **CECyT 12** "José María Morelos"
+- **CECyT 13** "Ricardo Flores Magón"
+- **CECyT 14** "Luis Enrique Erro"
+- **CECyT 15** "Diódoro Antúnez Echegaray"
+- **CECyT 16** "Hidalgo"
+- **CECyT 17** "León, Guanajuato"
+- **CECyT 18** "Zacatecas Occidente"
+- **CECyT 19** "Ecatepec"
+
+#### CET - Centro de Estudios Tecnológicos
+
+- **CET 1** "Walter Cross Buchanan"
+
+### Superior (33 logos)
+
 Logos de las escuelas, centros y unidades de nivel superior del IPN:
 
 #### Centros Interdisciplinarios
+
 - **CICS UMA** - Centro Interdisciplinario de Ciencias de la Salud Unidad Milpa Alta
 - **CICS UST** - Centro Interdisciplinario de Ciencias de la Salud Unidad Santo Tomás
 
 #### Escuelas Nacionales
+
 - **ENBA** - Escuela Nacional de Biblioteconomía y Archivonomía
 - **ENCB** - Escuela Nacional de Ciencias Biológicas
 - **ENMH** - Escuela Nacional de Medicina y Homeopatía
 
 #### Escuelas Superiores
+
 - **ESCA Santo Tomás** - Escuela Superior de Comercio y Administración Unidad Santo Tomás
 - **ESCA Tepepan** - Escuela Superior de Comercio y Administración Unidad Tepepan
 - **ESCOM** - Escuela Superior de Cómputo
@@ -43,6 +73,7 @@ Logos de las escuelas, centros y unidades de nivel superior del IPN:
 - **EST** - Escuela Superior de Turismo
 
 #### Unidades Profesionales Interdisciplinarias
+
 - **UPIBI** - Unidad Profesional Interdisciplinaria de Biotecnología
 - **UPIEM** - Unidad Profesional Interdisciplinaria de Energía y Movilidad
 - **UPIIC** - Unidad Profesional Interdisciplinaria de Ingeniería y Ciencias de la Computación
@@ -56,20 +87,23 @@ Logos de las escuelas, centros y unidades de nivel superior del IPN:
 
 ## 🖼️ Formato de Archivos
 
-Todos los logos están en formato **WebP**, optimizado para la web y que proporciona una excelente relación entre calidad y tamaño de archivo.
+La mayoría de los logos están en formato **WebP**, optimizado para la web y que proporciona una excelente relación entre calidad y tamaño de archivo. Algunos archivos pueden estar en formato PNG.
 
 ## 📋 Nomenclatura
 
 Los archivos siguen el patrón: `{siglas-escuela}-logo.webp`
 
 Ejemplo:
+
 - `escom-logo.webp`
 - `upiicsa-logo.webp`
 - `cecyt1-logo.webp`
 
+
 ## 🎯 Uso
 
 Este repositorio puede ser utilizado para:
+
 - Proyectos relacionados con el IPN
 - Aplicaciones web o móviles que requieran los logos de las escuelas
 - Materiales educativos y presentaciones
@@ -82,7 +116,8 @@ Los logos son propiedad del Instituto Politécnico Nacional y están sujetos a s
 ## 🤝 Contribuciones
 
 Si deseas agregar logos faltantes o actualizar los existentes:
-1. Asegúrate de que el archivo esté en formato WebP
+
+1. Asegúrate de que el archivo esté en formato WebP o PNG
 2. Sigue la nomenclatura establecida
 3. Coloca el archivo en la carpeta correspondiente (Media Superior o Superior)
 
